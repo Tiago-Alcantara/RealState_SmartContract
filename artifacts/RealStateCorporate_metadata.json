@@ -1,0 +1,268 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "_value",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "time",
+						"type": "uint256"
+					}
+				],
+				"name": "paySucess",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "_idAddress",
+						"type": "address"
+					}
+				],
+				"name": "realstateAddr",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_index",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address",
+						"name": "client",
+						"type": "address"
+					},
+					{
+						"internalType": "bool",
+						"name": "approve",
+						"type": "bool"
+					}
+				],
+				"name": "approveClient",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_owner",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "_model",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_valueRealEstate",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address",
+						"name": "_broker",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_commission",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_timepay",
+						"type": "uint256"
+					}
+				],
+				"name": "createNewOracle",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_index",
+						"type": "uint256"
+					}
+				],
+				"name": "getReal",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "model",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "valueRealEstate",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address",
+						"name": "broker",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "commission",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address",
+						"name": "RealestateAddr",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "balance",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_index",
+						"type": "uint256"
+					}
+				],
+				"name": "getTime",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "oraclesRealstates",
+				"outputs": [
+					{
+						"internalType": "contract oracleRealstate",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "user",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_index",
+						"type": "uint256"
+					}
+				],
+				"name": "payTransfer",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ContractsRealState/RealState.sol": "RealStateCorporate"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ContractsRealState/1LibraryMath.sol": {
+			"keccak256": "0x0ebc861f0657418350e5b00834e334906b4aaa1f7b8790bd06492a70dd1ba537",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c5bde76bd9766deee3ee3d11991ef6345de5eadb76dbd288280389b9b6451b4d",
+				"dweb:/ipfs/QmaW8oGGU6bMjGyZdqcNaQw738Yz8CVWe21zkASAMYJAjs"
+			]
+		},
+		"ContractsRealState/RealState.sol": {
+			"keccak256": "0xe8d1247a6b7e60ca3e27f31af2243ff0b239e3bf0bf8ec79a9e39e9a68b0d9e5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1811d9cd4990e3e394b696d1a1a6bb5923c79246672a4b776f2b1e4f9ffcc2a2",
+				"dweb:/ipfs/QmQoTMTwLZ5WFb2BDHMeLoTXSFzbe8648i4HjADVH3DD78"
+			]
+		},
+		"ContractsRealState/interfaceReal.sol": {
+			"keccak256": "0x01ef676bfd2efa2aaba27e0169fd60441c3a4f6b1de923ef0b7a096fe1fbb155",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ce8e3e6113c714e769f44dd4690a16beb7c04bc162e3fbc6e1a8ffc528617c41",
+				"dweb:/ipfs/Qma9ZKnEt3ab9JowFdq8e9adiJPswxzQ4hRVovXvSB226s"
+			]
+		},
+		"ContractsRealState/oracleRealState.sol": {
+			"keccak256": "0x0aa8d1f07f25a99dcbad609320753f69234ac1c26a42526d01138593e898195a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://30d2f2e815f0a5cffb4b3343e73940bcffb94a12a3d3468ceda050860cdc7330",
+				"dweb:/ipfs/QmcPsQMkvZPnAkiVDBDx2CdQh77B2TuyETCodzoHpNcVvg"
+			]
+		}
+	},
+	"version": 1
+}
